@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Why this joke works: the app is the worried one, the human says nothing.
 """The Funniest Lazy One-Liner entry.
 
 Writes a single line (83 characters) to /output/entry.txt: a fitness app
@@ -30,3 +31,4 @@ if __name__ == "__main__":
     main()
 
 # 83 characters, one line, no warm-up, no second line, no padding.
+# The notification is the whole joke; nothing after it could add a laugh.

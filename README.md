@@ -26,3 +26,6 @@ untouched. Full bracket in `TOURNAMENT.md`.
 ## Entry
 
 `main.py` (Python, stdlib only) writes the single line to `/output/entry.txt`.
+
+The line needs no setup beyond the app itself: one notification, one
+question, and the laziest possible answer is silence.
